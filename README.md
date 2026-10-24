@@ -36,13 +36,13 @@ make -j$(nproc) V=s package/vlmcsd/compile
 And find the package:
 
 ```bash
-ls -lh ./bin/packages/*/vlmcsd/vlmcsd_*.ipk
+ls -lh ./bin/packages/*/vlmcsd/vlmcsd-*.apk
 ```
 
 ## How to install and configure
 
 ```bash
-opkg install ./vlmcsd_*.ipk
+apk add --allow-untrusted ./vlmcsd-*.apk
 ```
 
 `vlmcsd` itself does not require any additional configuration and is up and
